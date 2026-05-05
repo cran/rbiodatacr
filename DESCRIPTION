@@ -2,7 +2,7 @@ Package: rbiodatacr
 Type: Package
 Title: R Client for the BIODATACR Biodiversity Data Platform of Costa
         Rica
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: person(
     "Manuel", "Spinola",
     email = "mspinola10@gmail.com",
@@ -28,9 +28,9 @@ Depends: R (>= 4.1.0)
 LazyData: true
 Language: en-US
 NeedsCompilation: no
-Packaged: 2026-04-28 01:22:28 UTC; manuel_nuevo
+Packaged: 2026-05-05 18:45:29 UTC; manuel_nuevo
 Author: Manuel Spinola [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-7839-1908>)
 Maintainer: Manuel Spinola <mspinola10@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-04-29 07:30:02 UTC
+Date/Publication: 2026-05-05 22:30:16 UTC
