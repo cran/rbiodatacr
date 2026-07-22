@@ -1,11 +1,11 @@
-e3b7e6a114980c9b6b965baff950997a *DESCRIPTION
+e299e0a29957e601cdb51c9f48ac1c2c *DESCRIPTION
 e6234f769d26b4d701248031f221afa3 *LICENSE
 ee142d448bc44def31217c42207a0e0f *NAMESPACE
-15442783f3e71c65d37f8b34746aebd0 *NEWS.md
+3284f556c74233bf32e81a772a1e88f5 *NEWS.md
 342555e48613f612c7431b9c1aaa3c81 *R/bdcr_count.R
 4b2d8f5cad7dfd39c5c791d82d5bbad6 *R/bdcr_count_batch.R
-21cf334ab16c0ed400f4855e0729975c *R/bdcr_occurrences.R
-8df6bd29d1a3f61163cb0f85dccba0fa *R/bdcr_occurrences_batch.R
+b478662f1b62dbd8a25c26d8dddd645b *R/bdcr_occurrences.R
+185f5a364e2b1b6f301e8fc72319839f *R/bdcr_occurrences_batch.R
 b2edbf12cad870379a0feefc6d04ab81 *R/bdcr_quality_check.R
 6f20a81667f9235d62021c661fde3653 *R/bdcr_species_search.R
 2d104b1f4602830aff2ace4b69508c2e *R/data.R
@@ -19,8 +19,8 @@ b0c27c971945da29dbfff083ba861360 *inst/doc/introduccion.Rmd
 409257ef6150a98e8ec9921e3c5c8af9 *inst/doc/introduccion.html
 c9c76b7137bb18406ecb212fbb3e93cb *man/bdcr_count.Rd
 b2c881c937cf30ef5145bb97773b383e *man/bdcr_count_batch.Rd
-262ecf31caf0d5accf17b7ee1803a5f7 *man/bdcr_occurrences.Rd
-21cdacfef7e6d7e0a4164b239a5789b0 *man/bdcr_occurrences_batch.Rd
+626c369f765bb72e30a0758511946774 *man/bdcr_occurrences.Rd
+a54fb3aa1501affee2ab0c223bfebb78 *man/bdcr_occurrences_batch.Rd
 091f6df0c3f61ecd0a289a56b65b8fcc *man/bdcr_quality_check.Rd
 f865dca41668d50822eca5e5c1d7acf4 *man/bdcr_species_search.Rd
 3ee62a38c0aa02a7cd743247e6fa53ee *man/cr_outline.Rd
